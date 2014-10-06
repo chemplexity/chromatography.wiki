@@ -3,7 +3,7 @@
 ####Methods
    1. [File Conversion](https://github.com/chemplexity/chromatography/wiki#file-conversion)
    2. [Baseline Correction](https://github.com/chemplexity/chromatography/wiki#baseline-correction)
-   3. [Curve Fitting](https://github.com/chemplexity/chromatography/wiki#peak-integration)
+   3. [Peak Integration](https://github.com/chemplexity/chromatography/wiki#peak-integration)
 
 ####File Conversion
 
