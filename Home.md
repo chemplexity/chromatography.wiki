@@ -1,4 +1,11 @@
-###Importing Data
+## Table of Contents
+
+####Methods
+   1. [File Conversion](https://github.com/chemplexity/chromatography/wiki#file-conversion)
+   2. [Baseline Correction](https://github.com/chemplexity/chromatography/wiki#baseline-correction)
+   3. [Curve Fitting](https://github.com/chemplexity/chromatography/wiki#curve-fitting)
+
+####File Conversion
 
 Use the `FileIO` class to import data into the MATLAB workspace. Initialize the `FileIO` class with the following command:
 
@@ -18,15 +25,9 @@ Append an existing data structure with additional files of any supported file ty
 data = obj.import('FileType', '.D', 'Data', data)
 ````
 
-Need more help using the `FileIO` class? Use the `help` method on the MATLAB command line to print available methods and syntax for the `FileIO` class.
+####Baseline Correction
 
-````matlab
-obj.help
-````
-
-###Baseline Correction
-
-Use the `BaselineCorrection` class for baseline correction. Intialize the `BaselineCorrection` class with the command:
+Use the `BaselineCorrection` class for baseline correction. Initialize the `BaselineCorrection` class with the command:
 
 ````matlab
 obj = BaselineCorrection
@@ -43,9 +44,23 @@ Refine the baseline calculation by adjusting the parameters `Smoothness` and `As
 ````matlab
 data = obj.baseline(data, 'Samples', 'all', 'Ions', 'all', 'Smoothness', 10^7, 'Asymmetry', 10^-3)
 ````
+  
+####Peak Integration
 
-Use the `help` method on the MATLAB command line to print available methods and syntax for the `BaselineCorrection` class.
+Use the `PeakProcessing` class for peak detection and peak area determination. Initialize the `PeakProcessing` class with the following:
 
 ````matlab
-obj.help
+obj = PeakProcessing
+````
+
+Calculate peak area using the `integrate` method. Use the following command to automatically detect and integrate the largest peak in each ion chromatogram from your LC/MS dataset:
+
+````matlab
+data = obj.integrate(data)
+````
+
+Find and integrate peaks within a given time frame. For example, find the largest peak in each ion chromatogram with a retention time between 10-20 min:
+
+````matlab
+data = obj.integrate(data, 'WindowCenter', 15.0, 'WindowSize', 10.0)
 ````
