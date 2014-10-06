@@ -4,6 +4,7 @@
    1. [File Conversion](https://github.com/chemplexity/chromatography/wiki#file-conversion)
    2. [Baseline Correction](https://github.com/chemplexity/chromatography/wiki#baseline-correction)
    3. [Peak Integration](https://github.com/chemplexity/chromatography/wiki#peak-integration)
+   4. [Misc.](https://github.com/chemplexity/chromatography/wiki#normalization)
 
 ####File Conversion
 
@@ -64,3 +65,30 @@ Find and integrate peaks within a given time frame. For example, find the larges
 ````matlab
 data = obj.integrate(data, 'WindowCenter', 15.0, 'WindowSize', 10.0)
 ````
+
+####Normalization
+
+Use the `Normalize` method to normalize a signal between 0 and 1:
+
+````matlab
+y = Normalize(y)
+````
+
+####Derivatives
+
+Take the derivative of a signal using the `Derivative` method:
+
+````matlab
+dy = Derivative(y)
+````
+
+Calculate the derivative of a signal to the n<sup>th</sup> degree with the `Degree` option. For example, to return the fourth derivative of a signal, issue the following command:
+
+````matlab
+dy = Derivative(y, 'Degree', 4)
+````
+
+Obtain better results when determining the derivative signal by including the `Smoothing` option:
+
+````matlab
+dy = Derivative(y, 'Degree', 4, 'Smoothing', true)
