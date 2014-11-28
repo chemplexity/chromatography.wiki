@@ -25,7 +25,7 @@ obj.import(filetype)
 obj.import(filetype, 'OptionName', optionvalue...)
 ````
 
-####Baseline
+##Baseline
 
 Perform baseline correction of chromatographic data.
 
@@ -35,7 +35,7 @@ obj.baseline(data)
 obj.baseline(data, 'OptionName', optionvalue...)
 ````
 
-####Integrate
+##Integrate
 
 Perform peak detection and calculate peak area.
 
@@ -45,7 +45,7 @@ obj.integrate(data)
 obj.integrate(data, 'OptionName', optionvalue...)
 ````
 
-####Visualization
+##Visualization
 
 Plot chromatograms, baselines, and curve fitting results
 
