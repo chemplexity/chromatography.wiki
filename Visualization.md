@@ -1,6 +1,6 @@
 ##[Visualization](#visualization)
 
-Use the visualize method to quickly generate publication quality figures of your chromatography data.
+Use the visualize method to quickly generate publication quality figures from your chromatography data.
 
 ##Syntax
 
