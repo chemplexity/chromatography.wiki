@@ -5,7 +5,7 @@
    2. [Import](https://github.com/chemplexity/chromatography/wiki#import)
    3. [Baseline](https://github.com/chemplexity/chromatography/wiki#baseline)
    4. [Integration](https://github.com/chemplexity/chromatography/wiki#integration)
-   5. [Visualization](https://github.com/chemplexity/chromatography/wiki#visualization)
+   5. [Visualization](https://github.com/chemplexity/chromatography/wiki/Visualization)
 
 ##Initialize
 
@@ -43,14 +43,4 @@ Perform peak detection and calculate peak area.
 ````matlab
 obj.integrate(data)
 obj.integrate(data, 'OptionName', optionvalue...)
-````
-
-##Visualization
-
-Plot chromatograms, baselines, and curve fitting results
-
-####Syntax
-````matlab
-obj.visualize(data)
-obj.visualize(data, 'OptionName', optionvalue...)
 ````
