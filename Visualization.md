@@ -12,8 +12,8 @@ obj.visualize(data, 'OptionName', optionvalue)
 
 <table border="0" align="center" style="width:100%">
 
-<th width="15%">Name</th>
-<th width="15%">Value</th>
+<th width="17.5%">Name</th>
+<th width="17.5%">Value</th>
 <th>Output</th>
 
 <tr><td colspan="3"></td></tr>
@@ -24,7 +24,7 @@ obj.visualize(data, 'OptionName', optionvalue)
 	<code>'all'</code>
 </td>
 <td valign="middle" align="center">
-	<img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/samples.png" width="90%"/>
+	<img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/samples.png" width="100%"/>
 </td>
 </tr>
 
@@ -36,7 +36,7 @@ obj.visualize(data, 'OptionName', optionvalue)
 	<code>[2,4]</code>
 </td>
 <td valign="middle" align="center">
-	<img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/tic.png" width="90%"/>
+	<img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/tic.png" width="100%"/>
 </td>	
 </tr>
 
@@ -48,7 +48,7 @@ obj.visualize(data, 'OptionName', optionvalue)
 	<code>'all'</code>
 </td>
 <td valign="middle" align="center">
-	<img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/ions.png" width="90%"/>
+	<img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/ions.png" width="100%"/>
 </td>
 </tr>
 
@@ -60,7 +60,7 @@ obj.visualize(data, 'OptionName', optionvalue)
 	<code>[4,10]</code>
 </td>
 <td valign="middle" align="center">
-	<img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/xic.png" width="90%"/>
+	<img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/xic.png" width="100%"/>
 </td>	
 </tr>
 
@@ -74,7 +74,7 @@ obj.visualize(data, 'OptionName', optionvalue)
 	<code>'stacked'</code>
 </td>
 <td valign="middle" align="center">
-	<img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/stacked.png" width="90%"/>
+	<img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/stacked.png" width="100%"/>
 </td>
 </tr>
 
@@ -86,7 +86,7 @@ obj.visualize(data, 'OptionName', optionvalue)
 	<code>'overlaid'</code>
 </td>
 <td valign="middle" align="center">
-	<img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/full.png" width="90%"/>
+	<img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/full.png" width="100%"/>
 </td>	
 </tr>
 
@@ -100,7 +100,7 @@ obj.visualize(data, 'OptionName', optionvalue)
 	<code>'normalized'</code>
 </td>
 <td valign="middle" align="center">
-	<img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/normalized.png" width="90%"/>
+	<img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/normalized.png" width="100%"/>
 </td>
 </tr>
 
@@ -112,7 +112,7 @@ obj.visualize(data, 'OptionName', optionvalue)
 	<code>'full'</code>
 </td>
 <td valign="middle" align="center">
-	<img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/full.png" width="90%"/>
+	<img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/full.png" width="100%"/>
 </td>	
 </tr>
 
@@ -126,7 +126,7 @@ obj.visualize(data, 'OptionName', optionvalue)
 	<code>[10,30]</code>
 </td>
 <td valign="middle" align="center">
-	<img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/xlim.png" width="90%"/>
+	<img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/xlim.png" width="100%"/>
 </td>		
 </tr>
 
@@ -138,7 +138,7 @@ obj.visualize(data, 'OptionName', optionvalue)
 	<code>[2000, 20000]</code>
 </td>
 <td valign="middle" align="center">
-	<img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/ylim.png" width="90%"/>
+	<img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/ylim.png" width="100%"/>
 </td>
 </tr>
 
@@ -152,7 +152,7 @@ obj.visualize(data, 'OptionName', optionvalue)
 	<code>'on'</code>
 </td>
 <td valign="middle" align="center">
-	<img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/legend.png" width="90%"/>
+	<img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/legend.png" width="100%"/>
 </td>
 </tr>
 
@@ -166,7 +166,7 @@ obj.visualize(data, 'OptionName', optionvalue)
 	<code>'gray'</code>
 </td>
 <td valign="middle" align="center">
-	<img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/colorgray.png" width="90%"/>
+	<img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/colorgray.png" width="100%"/>
 </td>
 </tr>
 
@@ -179,7 +179,7 @@ obj.visualize(data, 'OptionName', optionvalue)
 </td>
 
 <td valign="middle" align="center">
-	<img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/colorcopper.png" width="90%"/>
+	<img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/colorcopper.png" width="100%"/>
 </td>
 </tr>
 
@@ -192,7 +192,7 @@ obj.visualize(data, 'OptionName', optionvalue)
 </td>
 
 <td valign="middle" align="center">
-	<img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/colorwinter.png" width="90%"/>
+	<img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/colorwinter.png" width="100%"/>
 </td>
 </tr>
 
@@ -205,7 +205,7 @@ obj.visualize(data, 'OptionName', optionvalue)
 </td>
 
 <td valign="middle" align="center">
-	<img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/colorhsv.png" width="90%"/>
+	<img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/colorhsv.png" width="100%"/>
 </td>	
 </tr>
 
@@ -218,7 +218,7 @@ obj.visualize(data, 'OptionName', optionvalue)
 </td>
 
 <td valign="middle" align="center">
-	<img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/colorjet.png" width="90%"/>
+	<img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/colorjet.png" width="100%"/>
 </td>
 </tr>
 
