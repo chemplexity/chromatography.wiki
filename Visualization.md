@@ -182,7 +182,7 @@ obj.visualize(data, 'OptionName', optionvalue,...)
 
 ##<a name="visualization_examples">Examples</a>
 
-The figures below demonstrate each option using the <code>[example data](https://github.com/chemplexity/chromatography/tree/master/Examples/Data)</code> included with this toolbox.
+The figures below demonstrate each option individually using the <code>[example data](https://github.com/chemplexity/chromatography/tree/master/Examples/Data)</code> included with this toolbox.
 
 <table border="0" align="center" style="width:100%">
 
