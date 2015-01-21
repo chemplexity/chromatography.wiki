@@ -38,8 +38,8 @@ obj.visualize(data, 'OptionName', optionvalue,...)
 
 <table border="0" align="center" width="100%">
 
-<th width="20%">Name</th>
-<th width="20%">Value</th>
+<th width="15%">Name</th>
+<th width="15%">Value</th>
 <th>Description</th>
 
 <tr>
