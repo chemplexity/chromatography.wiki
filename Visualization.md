@@ -11,7 +11,7 @@ Use the <code>visualize</code> method to generate publication quality figures fr
 ##<a name="visualization_syntax">Syntax</a>
 
 ````matlab
-obj.visualize(data, 'OptionName', optionvalue)
+obj.visualize(data, 'OptionName', optionvalue,...)
 ````
 
 ##<a name="visualization_input">Input</a>
