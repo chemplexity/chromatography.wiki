@@ -173,8 +173,8 @@ obj.visualize(data, 'OptionName', optionvalue,...)
 <code><a name="export">'export'</a></code>
 </td>
 
-<td align="center">{<i>file</i>, <i>format</i>, <i>dpi</i>}</td>
-<td align="justify">Export figure as image (<a href="http://www.mathworks.com/help/matlab/ref/print.html">MATLAB documentation</a>)</td>
+<td align="center"><i>cell</i></td>
+<td align="justify">Exports figure as image (<a href="http://www.mathworks.com/help/matlab/ref/print.html">MATLAB documentation</a>)</td>
 
 </tr>
 <tr></tr>
