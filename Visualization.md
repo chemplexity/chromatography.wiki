@@ -39,7 +39,7 @@ obj.visualize(data, 'OptionName', optionvalue,...)
 <table border="0" align="center" width="100%">
 
 <th width="15%">Name</th>
-<th width="15%">Value</th>
+<th width="18%">Value</th>
 <th>Description</th>
 
 <tr>
@@ -152,7 +152,7 @@ obj.visualize(data, 'OptionName', optionvalue,...)
 </td>
 
 <td align="center"><code>'on'</code> | <code>'off'</code></td>
-<td align="justify">Displays a legend containing names of <code>chromatograms</code></td>
+<td align="justify">Display legend with names of <code>chromatograms</code></td>
 
 </tr>
 <tr></tr>
@@ -174,7 +174,7 @@ obj.visualize(data, 'OptionName', optionvalue,...)
 </td>
 
 <td align="center">{<i>file</i>, <i>format</i>, <i>dpi</i>}</td>
-<td align="justify">Exports figure as an image file (<a href="http://www.mathworks.com/help/matlab/ref/print.html">MATLAB documentation</a>)</td>
+<td align="justify">Export figure as image (<a href="http://www.mathworks.com/help/matlab/ref/print.html">MATLAB documentation</a>)</td>
 
 </tr>
 <tr></tr>
