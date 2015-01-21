@@ -1,22 +1,27 @@
 #[Visualization](#visualization)
 
-Use the <code>visualize</code> method to generate publication quality figures of your chromatography dataset. A number of 
+Use the <code>visualize</code> method to generate publication quality figures from your chromatography data. See the documentation below for more information about getting started.
 
+##Contents
+1. <a href="#visualization_syntax">Syntax</a></b>
+2. <a href="#visualization_input">Input</a></b>
+3. <a href="#visualization_options">Options</a></b>
+4. <a href="#visualization_examples">Examples</a></b>
 
-##[Syntax](#visualization_syntax)
+##<a name="visualization_syntax">Syntax</a>
 
 ````matlab
 obj.visualize(data, 'OptionName', optionvalue)
 ````
 
-##[Input](#visualization_input)
+##<a name="visualization_input">Input</a>
 
-<table width="100%">
+<table border="0" align="center" width="100%">
 <th>Name</th>
 <th>Value</th>
 <th>Description</th>
 
-<tr><td colspan="3"></td></tr>
+<tr></tr>
 
 <tr>
 
@@ -29,7 +34,7 @@ obj.visualize(data, 'OptionName', optionvalue)
 
 </table>
 
-##[Options](#visualization_options)
+##<a name="visualization_options">Options</a>
 
 <table border="0" align="center" width="100%">
 
@@ -38,9 +43,6 @@ obj.visualize(data, 'OptionName', optionvalue)
 <th>Description</th>
 
 <tr>
-
-<td colspan="3"></td>
-
 </tr>
 <tr>
 
@@ -56,7 +58,7 @@ obj.visualize(data, 'OptionName', optionvalue)
 <tr>
 
 <td align="center"><i>index</i></td>
-<td align="justify" nowrap>Row index of <code>samples</code> in <code><a href="#data">data</a></code></td> 
+<td align="justify">Row index of <code>samples</code> in <code><a href="#data">data</a></code></td> 
 
 </tr>
 <tr></tr>
@@ -172,14 +174,15 @@ obj.visualize(data, 'OptionName', optionvalue)
 </td>
 
 <td align="center">{<i>file</i>, <i>format</i>, <i>dpi</i>}</td>
-<td align="justify" nowrap>Exports figure as an image file (<a href="http://www.mathworks.com/help/matlab/ref/print.html">see MATLAB documentation</a>)</td>
+<td align="justify">Exports figure as an image file (<a href="http://www.mathworks.com/help/matlab/ref/print.html">MATLAB documentation</a>)</td>
 
 </tr>
 <tr></tr>
 </table>
 
-##[Examples](#visualization_examples)
+##<a name="visualization_examples">Basic Examples</a>
 
+The figures below demonstrate each option using the <code>[example data](https://github.com/chemplexity/chromatography/tree/master/Examples/Data)</code> included with this toolbox.
 
 <table border="0" align="center" style="width:100%">
 
@@ -189,7 +192,7 @@ obj.visualize(data, 'OptionName', optionvalue)
 
 <tr>
 
-<td colspan="3"></td>
+<td colspan="3" align="center"><b>Sample Selection</b></td>
 
 </tr>
 <tr>
@@ -215,7 +218,7 @@ obj.visualize(data, 'OptionName', optionvalue)
 </tr>
 <tr>
 
-<td colspan="3"></td>
+<td colspan="3" align="center"><b>Ion Selection</b></td>
 
 </tr>
 <tr>
