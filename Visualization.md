@@ -11,7 +11,7 @@ Use the <code>visualize</code> method to generate publication quality figures fr
 ##<a name="visualization_syntax">Syntax</a>
 
 ````matlab
-obj.visualize(data, 'OptionName', optionvalue,...)
+fig = obj.visualize(data, 'OptionName', optionvalue,...)
 ````
 
 ##<a name="visualization_input">Input</a>
@@ -174,7 +174,7 @@ obj.visualize(data, 'OptionName', optionvalue,...)
 </td>
 
 <td align="center"><i>cell</i></td>
-<td align="justify">Exports figure as image (<a href="http://www.mathworks.com/help/matlab/ref/print.html">MATLAB documentation</a>)</td>
+<td align="justify">Export image of figure (<a href="http://www.mathworks.com/help/matlab/ref/print.html">MATLAB documentation</a>)</td>
 
 </tr>
 <tr></tr>
@@ -182,7 +182,7 @@ obj.visualize(data, 'OptionName', optionvalue,...)
 
 ##<a name="visualization_examples">Examples</a>
 
-The figures below demonstrate each option individually using the <code>[example data](https://github.com/chemplexity/chromatography/tree/master/Examples/Data)</code> included with this toolbox.
+The figures below were generated from the <code>[example data](https://github.com/chemplexity/chromatography/tree/master/Examples/Data)</code> included with this toolbox.
 
 <table border="0" align="center" style="width:100%">
 
@@ -394,6 +394,72 @@ The figures below demonstrate each option individually using the <code>[example 
 <td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/colorjet.png" width="100%"/></td>
 
 </tr>
+
+<tr>
+
+<td colspan="3" align="center"><b>Multiple Options</b></td>
+
+</tr>
+<tr>
+
+<td align="center" colspan="1">	
+<code><a href="#layout">'layout'</a></code><br>
+<code><a href="#scale">'scale'</a></code><br>
+<code><a href="#legend">'legend'</a></code>
+</td>
+
+<td align="center">
+<code>'stacked'</code><br>
+<code>'normalized'</code><br>
+<code>'on'</code>
+</td>
+
+<td valign="middle" align="center" style="width:65%"><img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/stacked_normalized_legend.png" width="100%"/></td>	
+
+</tr>
 <tr></tr>
 
+<tr>
+
+<td align="center" colspan="1">	
+<code><a href="#ions">'ions'</a></code><br>
+<code><a href="#xlim">'xlim'</a></code><br>
+<code><a href="#legend">'legend'</a></code><br>
+<code><a href="#colormap">'colormap'</a></code>
+</td>
+
+<td align="center">
+<code>[4,7,10]</code><br>
+<code>[15,25]</code><br>
+<code>'on'</code><br>
+<code>'hsv'</code>
+</td>
+
+<td valign="middle" align="center" style="width:65%"><img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/ions_xlim_legend_hsv.png" width="100%"/></td>	
+
+</tr>
+<tr></tr>
+
+<tr>
+
+<td align="center" colspan="1">	
+<code><a href="#ions">'ions'</a></code><br>
+<code><a href="#scale">'scale'</a></code><br>
+<code><a href="#xlim">'xlim'</a></code><br>
+<code><a href="#legend">'legend'</a></code><br>
+<code><a href="#colormap">'colormap'</a></code>
+</td>
+
+<td align="center">
+<code>[4,10]</code><br>
+<code>'normalized'</code><br>
+<code>[15,25]</code><br>
+<code>'on'</code><br>
+<code>'copper'</code><br>
+</td>
+
+<td valign="middle" align="center" style="width:65%"><img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Documentation/Images/Visualization/ions_scale_xlim_legend_colormap.png" width="100%"/></td>	
+
+</tr>
+<tr></tr>
 </table>
