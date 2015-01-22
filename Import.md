@@ -1,0 +1,158 @@
+
+#[Import](#import)
+
+Use the <code>import</code> method to load your data into the MATLAB workspace. Supported file extensions are listed in the compatibility chart <a href="#import_compatibility">here</a>.
+
+##Contents
+1. <a href="#import_syntax">Syntax</a></b>
+2. <a href="#import_input">Input</a></b>
+3. <a href="#import_options">Options</a></b>
+4. <a href="#import_compatibility">Compatibility</a></b>
+
+##<a name="import_syntax">Syntax</a>
+
+````matlab
+data = obj.import(filetype, 'OptionName', optionvalue,...)
+````
+
+##<a name="import_input">Input</a>
+
+<table border="0" align="center" width="100%">
+<th>Name</th>
+<th>Value</th>
+<th>Description</th>
+
+<tr></tr>
+<tr>
+
+<td align="center" rowspan="1">
+<code><a name="filetype">'filetype'</a></code>
+</td>
+
+<td align="center">
+<i>string</i>
+</td>
+
+<td align="justify">
+Supported <a href="#import_compatibility">file extension</a> (e.g. <code>'.CDF'</code>, <code>'.D'</code>)
+</td>
+
+</tr>
+</table>
+
+##<a name="import_options">Options</a>
+
+<table border="0" align="center" width="100%">
+
+<th width="15%">Name</th>
+<th width="18%">Value</th>
+<th>Description</th>
+
+<tr></tr>
+<tr>
+
+<td align="center" rowspan="1">
+<code><a name="append">'append'</a></code>
+</td>
+
+<td align="center">
+<i>structure</i>
+</td>
+
+<td align="justify">
+Append new data to an existing data structure
+</td>
+
+</tr>
+
+<tr></tr>
+<tr>
+
+<td align="center" rowspan="1">
+<code><a name="append">'progress'</a></code>
+</td>
+
+<td align="center">
+<code>'on'</code> | <code>'off'</code>
+</td>
+
+<td align="justify">
+Displays import progress in the MATLAB command window
+</td>
+
+</tr>
+</table>
+
+##<a name="import_compatibility">Compatibility</a>
+
+<table border="0" align="center" style="width:100%">
+
+<th width="5%" align="center">Type</th>
+<th width="5%" align="center">Extension</th>
+<th align="center" colspan="2">Instrument</th>
+<th align="center">Model</th>
+
+<tr></tr>
+<tr>
+
+<td align="center" valign="middle" rowspan="7">
+<code>Agilent</code>
+</td>
+
+<td align="center" valign="middle" rowspan="3">
+<code>'.D'</code>
+</td>
+
+<td align="center">HPLC</td>
+<td align="center" valign="middle" rowspan="3">MS</td>
+<td align="center">6130</td>
+
+</tr>
+<tr></tr>
+<tr>
+
+<td align="center">GC</td>
+<td align="center">5973</td>
+
+</tr>
+<tr></tr>
+<tr>
+
+<td align="center" valign="middle" rowspan="3">
+<code>'.MS'</code>
+</td>
+
+<td align="center">HPLC</td>
+<td align="center" valign="middle" rowspan="3">MS</td>
+<td align="center">6130</td>
+
+</tr>
+<tr></tr>
+<tr>
+
+<td align="center">GC</td>
+<td align="center">5973</td>
+
+</tr>
+<tr></tr>
+<tr>
+
+<td align="center" valign="middle" rowspan="3">
+<code>netCDF</code>
+</td>
+
+<td align="center" valign="middle" rowspan="3">
+<code>'.CDF'</code>
+</td>
+
+<td align="center">HPLC</td>
+<td align="center" valign="middle" rowspan="3">MS</td>
+<td align="center" valign="middle" rowspan="3"><code>Agilent</code></td>
+
+</tr>
+<tr></tr>
+<tr>
+
+<td align="center">GC</td>
+
+</table>
