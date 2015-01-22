@@ -2,7 +2,7 @@
 
 ###Methods
    1. [Initialize](https://github.com/chemplexity/chromatography/wiki#initialize)
-   2. [Import](https://github.com/chemplexity/chromatography/wiki#import)
+   2. [Import](https://github.com/chemplexity/chromatography/wiki/Import)
    3. [Baseline](https://github.com/chemplexity/chromatography/wiki#baseline)
    4. [Integration](https://github.com/chemplexity/chromatography/wiki#integration)
    5. [Visualization](https://github.com/chemplexity/chromatography/wiki/Visualization)
@@ -13,16 +13,6 @@ To get started, load the `Chromatography` class.
 
 ````matlab
 obj = Chromatography
-````
-
-##Import
-
-Import raw instrument data files in the MATLAB workspace with the `import` method. 
-
-####Syntax
-````matlab
-obj.import(filetype)
-obj.import(filetype, 'OptionName', optionvalue...)
 ````
 
 ##Baseline
