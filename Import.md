@@ -77,7 +77,7 @@ Append new data to an existing data structure
 </td>
 
 <td align="justify">
-Displays import progress in the MATLAB command window
+Displays import progress in the command window
 </td>
 
 </tr>
