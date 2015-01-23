@@ -156,4 +156,4 @@ Displays import progress in the command window
 <td align="center">GC</td>
 
 </table>
-  *Compatibility confirmed, but potentially not limited to. Please submit any issues or file type requests <a href="https://github.com/chemplexity/chromatography/issues">here</a>
+  *Compatibility confirmed, but potentially not limited to. Please submit any issues or file type requests <a href="https://github.com/chemplexity/chromatography/issues">here</a>.
