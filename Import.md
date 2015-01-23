@@ -69,7 +69,7 @@ Append new data to an existing data structure
 <tr>
 
 <td align="center" rowspan="1">
-<code><a name="append">'progress'</a></code>
+<code><a name="progress">'progress'</a></code>
 </td>
 
 <td align="center">
