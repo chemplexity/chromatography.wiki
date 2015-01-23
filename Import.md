@@ -45,7 +45,7 @@ Supported <a href="#import_compatibility">file extension</a> (e.g. <code>'.CDF'<
 <table border="0" align="center" width="100%">
 
 <th width="15%">Name</th>
-<th width="18%">Value</th>
+<th width="20%">Value</th>
 <th>Description</th>
 
 <tr></tr>
@@ -73,7 +73,7 @@ Append new data to an existing data structure
 </td>
 
 <td align="center">
-<code>'on'</code> | <code>'off'</code>
+<code>'on'</code>, <code>'off'</code>
 </td>
 
 <td align="justify">
