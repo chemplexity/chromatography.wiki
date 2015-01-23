@@ -28,7 +28,7 @@ fig = obj.visualize(data, 'OptionName', optionvalue,...)
 <td align="center" rowspan="1"><code><a name="data">'data'</a></code></td>
 
 <td align="center"><i>structure</i></td>
-<td align="justify">Structure containing a chromatography dataset</td>
+<td align="justify">Structure containing chromatography data</td>
 
 </tr>
 
@@ -65,7 +65,7 @@ fig = obj.visualize(data, 'OptionName', optionvalue,...)
 <tr>
 
 <td align="center" rowspan="5">
-	<code><a name="ions">'ions'</a></code>
+<code><a name="ions">'ions'</a></code>
 </td>
 
 <td align="center"><code>'all'</code></td>
@@ -129,7 +129,7 @@ fig = obj.visualize(data, 'OptionName', optionvalue,...)
 <code><a name="xlim">'xlim'</a></code>
 </td>
 
-<td align="center">[<i>xmin</i>, <i>xmax</i>]</td>
+<td align="center">[<i>value</i>, <i>value</i>]</td>
 <td align="justify">Sets x-axis limits to <code>xmin</code> and <code>xmax</code></td>
 
 </tr>
@@ -140,7 +140,7 @@ fig = obj.visualize(data, 'OptionName', optionvalue,...)
 <code><a name="ylim">'ylim'</a></code>
 </td>
 
-<td align="center">[<i>ymin</i>,<i>ymax</i>]</td>
+<td align="center">[<i>value</i>, <i>value</i>]</td>
 <td align="justify">Sets y-axis limits to <code>ymin</code> and <code>ymax</code></td>
 
 </tr>
@@ -151,7 +151,7 @@ fig = obj.visualize(data, 'OptionName', optionvalue,...)
 <code><a name="legend">'legend'</a></code>
 </td>
 
-<td align="center"><code>'on'</code> | <code>'off'</code></td>
+<td align="center"><code>'on'</code>, <code>'off'</code></td>
 <td align="justify">Display legend with names of <code>chromatograms</code></td>
 
 </tr>
@@ -162,8 +162,8 @@ fig = obj.visualize(data, 'OptionName', optionvalue,...)
 <code><a name="colormap">'colormap'</a></code>
 </td>
 
-<td align="center"><i>name</i></td>
-<td align="justify">Selects colormap to apply to <code>chromatograms</code></td>
+<td align="center"><i>string</i></td>
+<td align="justify">Name of colormap to apply to <code>chromatograms</code></td>
 
 </tr>
 <tr></tr>
@@ -397,7 +397,7 @@ The figures below were generated from the <code>[example data](https://github.co
 
 <tr>
 
-<td colspan="3" align="center"><b>Multiple Options</b></td>
+<td colspan="3" align="center"><b>Combinations</b></td>
 
 </tr>
 <tr>
