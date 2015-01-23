@@ -397,7 +397,7 @@ The figures below were generated from the <code>[example data](https://github.co
 
 <tr>
 
-<td colspan="3" align="center"><b>Combinations</b></td>
+<td colspan="3" align="center"><b>Combining Options</b></td>
 
 </tr>
 <tr>
