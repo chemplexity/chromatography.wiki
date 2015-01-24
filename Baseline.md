@@ -152,7 +152,7 @@ Sets the <code>asymmetry</code> parameter to desired value
 </tr>
 </table>
 
-##<a name="import_compatibility">Examples</a>
+##<a name="baseline_examples">Examples</a>
 
 Manually set the parameters used for baseline calculation using the <a href="#smoothness"><code>smoothness</code></a> and <a href="#asymmetry"><code>asymmetry</code></a> options. Suggested ranges for these parameters are given below.
 
