@@ -1,8 +1,43 @@
 <b>Chromatography Toolbox</b> is a collection of methods and algorithms for processing chromatography data in MATLAB.
 
-####Table of Contents
-   1. [Initialize](https://github.com/chemplexity/chromatography/wiki)
-   2. [Import](https://github.com/chemplexity/chromatography/wiki/Import)
-   3. [Baseline](https://github.com/chemplexity/chromatography/wiki/Baseline)
-   4. [Integrate](https://github.com/chemplexity/chromatography/wiki)
-   5. [Visualize](https://github.com/chemplexity/chromatography/wiki/Visualize)
+###Table of Contents
+   1. [Initialize](#initialize)
+   2. [Import](#import)
+   3. [Baseline](#baseline)
+   4. [Integrate](#integrate)
+   5. [Visualize](#visualize)
+
+###<a name="initialize">Initialize</a>
+Initialize the <code>Chromatography</code> class to use any of the following methods: <a href="https://github.com/chemplexity/chromatography/wiki/Import"><code>import</code></a>, <a href="https://github.com/chemplexity/chromatography/wiki/Baseline"><code>baseline</code></a>, <a href="https://github.com/chemplexity/chromatography/wiki/Integrate"><code>integrate</code></a>, <a href="https://github.com/chemplexity/chromatography/wiki/Visualize"><code>visualize</code></a>.
+
+````matlab
+obj = Chromatography
+````
+
+###<a name="import" href="https://github.com/chemplexity/chromatography/wiki/Import">Import</a>  
+Import data into the MATLAB workspace with the <code>import</code> method.
+
+````matlab
+data = obj.import(filetype, 'OptionName', optionvalue)
+````
+
+###<a name="baseline" href="https://github.com/chemplexity/chromatography/wiki/Baseline">Baseline</a>  
+Perform baseline correction with the <code>baseline</code> method.
+
+````matlab
+data = obj.baseline(data, 'OptionName', optionvalue)
+````
+
+###<a name="integrate" href="https://github.com/chemplexity/chromatography/wiki/Integrate">Integrate</a>  
+Find peaks and determine peak area using the <code>integrate</code> method.
+
+````matlab
+data = obj.integrate(data, 'OptionName', optionvalue)
+````
+
+###<a name="visualize" href="https://github.com/chemplexity/chromatography/wiki/Visualize">Visualize</a>  
+Plot data and export high quality figures using the <code>visualize</code> method.
+
+````matlab
+fig = obj.visualize(data, 'OptionName', optionvalue)
+````
