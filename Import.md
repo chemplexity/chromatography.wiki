@@ -87,8 +87,8 @@ Displays import progress in the command window
 
 <table border="0" align="center" style="width:100%">
 
-<th width="5%" align="center">Type</th>
-<th width="5%" align="center">Extension</th>
+<th width="15%" align="center">Type</th>
+<th width="15%" align="center">Extension</th>
 <th align="center" colspan="2">Instrument</th>
 <th align="center">Model<sup>*</sup></th>
 
@@ -147,7 +147,7 @@ Displays import progress in the command window
 
 <td align="center">HPLC</td>
 <td align="center" valign="middle" rowspan="3">MS</td>
-<td align="center" valign="middle" rowspan="3"><code>Agilent</code></td>
+<td align="center" valign="middle" rowspan="3"><code>Agilent</code>, <code>Thermo</code></td>
 
 </tr>
 <tr></tr>
