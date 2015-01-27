@@ -1,6 +1,6 @@
 #[Visualize](#visualize)
 
-Use the <code>visualize</code> method to generate publication quality figures from your chromatography data. See the documentation below for more information about getting started.
+Use the <code>visualize</code> method to generate publication quality figures from your chromatography data.
 
 ##Contents
 1. <a href="#visualization_syntax">Syntax</a></b>
