@@ -189,6 +189,59 @@ Replace last results with most recent peak data
 </tr>
 </table>
 
+##<a name="integrate_examples">Examples</a>
+
+<table border="0" align="center" style="width:100%">
+
+<th width="5%">Name</th>
+<th width="5%">Value</th>
+<th>Output</th>
+
+<tr></tr>
+<tr>
+
+<td align="center" colspan="1">
+<code><a href="#center">'center'</a></code>
+</td>
+
+<td align="center"><code>18.5</code></td>
+
+<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/defaultintegrate.png" width="70%"/></td>
+
+</tr>
+<tr></tr>
+
+<tr>
+
+<td align="center" colspan="1">
+<code><a href="#center">'center'</a></code>
+</td>
+
+<td align="center"><code>19.5</code></td>
+
+<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/integratecenter.png" width="70%"/></td>
+
+</tr>
+<tr></tr>
+<tr>
+
+<td align="center" colspan="1">
+<code><a href="#center">'center'</a></code><br>
+<code><a href="#center">'width'</a></code>
+</td>
+
+<td align="center">
+<code>20.5</code><br>
+<code>1.0</code>
+</td>
+
+<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/integratecenterwidth.png" width="70%"/></td>
+
+</tr>
+<tr></tr>
+
+</table>
+
 ##<a name="integrate_references">References</a>
 
 * <a href="http://www.sciencedirect.com/science/article/pii/S0021967301005945"> K. Lan, et. al. Journal of Chromatography A, 915 (2001) 1</a>
