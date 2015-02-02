@@ -1,5 +1,7 @@
 #[Integrate](#integrate)
 
+The integrate method provides information about peaks such as: retention time, area, width, height and the curve fitting results. This information is determined through curve fitting analysis with an <a href="#integrate_references">exponential-gaussian hybrid model</a> for chromatographic peaks.
+
 ##Contents
 1. <a href="#integrate_syntax">Syntax</a>
 2. <a href="#integrate_input">Input</a>
