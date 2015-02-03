@@ -1,6 +1,6 @@
 #[Integrate](#integrate)
 
-The integrate method provides information about peaks such as: retention time, area, width, height and the curve fitting results. This information is determined through curve fitting analysis with an <a href="#integrate_references">exponential-gaussian hybrid model</a> for chromatographic peaks.
+The integrate method provides information about peaks such as: retention time, area, width, height and the curve fitting results. This information is determined through curve fitting analysis with an <a href="#integrate_references">exponential-gaussian hybrid model</a>.
 
 ##Contents
 1. <a href="#integrate_syntax">Syntax</a>
@@ -203,10 +203,16 @@ Replace last results with most recent peak data
 <tr>
 
 <td align="center" colspan="1">
+<code><a href="#samples">'samples'</a></code><br>
+<code><a href="#ions">'ions'</a></code><br>
 <code><a href="#center">'center'</a></code>
 </td>
 
-<td align="center"><code>18.5</code></td>
+<td align="center">
+<code>1</code><br>
+<code>'tic'</code><br>
+<code>18.5</code>
+</td>
 
 <td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/defaultintegrate.png" width="70%"/></td>
 
@@ -216,10 +222,16 @@ Replace last results with most recent peak data
 <tr>
 
 <td align="center" colspan="1">
+<code><a href="#samples">'samples'</a></code><br>
+<code><a href="#ions">'ions'</a></code><br>
 <code><a href="#center">'center'</a></code>
 </td>
 
-<td align="center"><code>19.5</code></td>
+<td align="center">
+<code>1</code><br>
+<code>'tic'</code><br>
+<code>19.5</code>
+</td>
 
 <td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/integratecenter.png" width="70%"/></td>
 
@@ -228,11 +240,15 @@ Replace last results with most recent peak data
 <tr>
 
 <td align="center" colspan="1">
+<code><a href="#samples">'samples'</a></code><br>
+<code><a href="#ions">'ions'</a></code><br>
 <code><a href="#center">'center'</a></code><br>
 <code><a href="#center">'width'</a></code>
 </td>
 
 <td align="center">
+<code>1</code><br>
+<code>'tic'</code><br>
 <code>20.5</code><br>
 <code>1.0</code>
 </td>
