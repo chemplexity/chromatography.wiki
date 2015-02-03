@@ -214,7 +214,7 @@ Replace last results with most recent peak data
 <code>18.5</code>
 </td>
 
-<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/defaultintegrate.png" width="70%"/></td>
+<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Integrate/defaultintegrate.png" width="70%"/></td>
 
 </tr>
 <tr></tr>
@@ -233,7 +233,7 @@ Replace last results with most recent peak data
 <code>19.5</code>
 </td>
 
-<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/integratecenter.png" width="70%"/></td>
+<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Integrate/integratecenter.png" width="70%"/></td>
 
 </tr>
 <tr></tr>
@@ -253,7 +253,7 @@ Replace last results with most recent peak data
 <code>1.0</code>
 </td>
 
-<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/integratecenterwidth.png" width="70%"/></td>
+<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Integrate/integratecenterwidth.png" width="70%"/></td>
 
 </tr>
 <tr></tr>
