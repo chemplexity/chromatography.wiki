@@ -210,27 +210,27 @@ Manually set the parameters used for baseline calculation using the <a href="#sm
 <td rowspan="5" align="center"><a href="#asymmetry"><code>'asymmetry'</code></a></td>
 
 <td align="center"><b>10<sup>-1</sup></b></td>
-<td align="center" valign="middle"><img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Examples/Images/Baseline/s3a-1.png" width="100%"/></td>
-<td align="center" valign="middle"><img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Examples/Images/Baseline/s6a-1.png" width="100%"/></td>
-<td align="center" valign="middle"><img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Examples/Images/Baseline/s9a-1.png" width="100%"/></td>
+<td align="center" valign="middle"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Baseline/s3a-1.png" width="100%"/></td>
+<td align="center" valign="middle"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Baseline/s6a-1.png" width="100%"/></td>
+<td align="center" valign="middle"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Baseline/s9a-1.png" width="100%"/></td>
 
 </tr>
 <tr></tr>
 <tr>
 
 <td align="center"><b>10<sup>-3</sup></b></td>
-<td align="center" valign="middle"><img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Examples/Images/Baseline/s3a-3.png" width="100%"/></td>
-<td align="center" valign="middle"><img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Examples/Images/Baseline/s6a-3.png" width="100%"/></td>
-<td align="center" valign="middle"><img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Examples/Images/Baseline/s9a-3.png" width="100%"/></td>
+<td align="center" valign="middle"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Baseline/s3a-3.png" width="100%"/></td>
+<td align="center" valign="middle"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Baseline/s6a-3.png" width="100%"/></td>
+<td align="center" valign="middle"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Baseline/s9a-3.png" width="100%"/></td>
 
 </tr>
 <tr></tr>
 <tr>
 
 <td align="center"><b>10<sup>-6</sup></b></td>
-<td align="center" valign="middle"><img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Examples/Images/Baseline/s3a-6.png" width="100%"/></td>
-<td align="center" valign="middle"><img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Examples/Images/Baseline/s6a-6.png" width="100%"/></td>
-<td align="center" valign="middle"><img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Examples/Images/Baseline/s9a-6.png" width="100%"/></td>
+<td align="center" valign="middle"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Baseline/s3a-6.png" width="100%"/></td>
+<td align="center" valign="middle"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Baseline/s6a-6.png" width="100%"/></td>
+<td align="center" valign="middle"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Baseline/s9a-6.png" width="100%"/></td>
 
 </tr>
 </table>
