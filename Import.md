@@ -1,7 +1,7 @@
 
 #[Import](#import)
 
-Use the <code>import</code> method to load your data into the MATLAB workspace. Supported file extensions are listed in the compatibility chart <a href="#import_compatibility">here</a>.
+Use the <code>import</code> method to load your data into the MATLAB workspace. Supported file extensions are listed in the chart <a href="#import_compatibility">below</a>.
 
 ##Contents
 1. <a href="#import_syntax">Syntax</a></b>
@@ -100,7 +100,7 @@ Displays import progress in the command window
 </td>
 
 <td align="center" valign="middle" rowspan="3">
-<code>'.D'</code>
+<code>.D</code>
 </td>
 
 <td align="center">HPLC</td>
@@ -119,7 +119,7 @@ Displays import progress in the command window
 <tr>
 
 <td align="center" valign="middle" rowspan="3">
-<code>'.MS'</code>
+<code>.MS</code>
 </td>
 
 <td align="center">HPLC</td>
@@ -137,17 +137,39 @@ Displays import progress in the command window
 <tr></tr>
 <tr>
 
+<td align="center" valign="middle" rowspan="1">
+	<code>Thermo</code>
+</td>
+
+<td align="center" valign="middle" rowspan="1">
+	<code>.RAW</code>
+</td>
+
+<td align="center">HPLC</td>
+<td align="center" valign="middle" rowspan="1">MS</td>
+
+<td align="center" valign="middle" rowspan="1">
+	LCQ Deca XP
+</td>
+
+</tr>
+<tr></tr>
+<tr>
+
 <td align="center" valign="middle" rowspan="3">
-<code>netCDF</code>
+	<code>netCDF</code>
 </td>
 
 <td align="center" valign="middle" rowspan="3">
-<code>'.CDF'</code>
+	<code>.CDF</code>
 </td>
 
 <td align="center">HPLC</td>
 <td align="center" valign="middle" rowspan="3">MS</td>
-<td align="center" valign="middle" rowspan="3"><code>Agilent</code>, <code>Thermo</code></td>
+
+<td align="center" valign="middle" rowspan="3">
+	<code>Agilent</code>, <code>Thermo</code>
+</td>
 
 </tr>
 <tr></tr>
@@ -155,5 +177,6 @@ Displays import progress in the command window
 
 <td align="center">GC</td>
 
+</tr>
 </table>
   *Compatibility confirmed, but potentially not limited to. Please submit any issues or file type requests <a href="https://github.com/chemplexity/chromatography/issues">here</a>.
