@@ -202,7 +202,7 @@ The figures below were generated from the <code>[example data](https://github.co
 </td>
 
 <td align="center"><code>'all'</code></td>
-<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Examples/Images/Visualization/samples.png" width="100%"/></td>
+<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/samples.png" width="100%"/></td>
 
 </tr>
 <tr></tr>
@@ -213,7 +213,7 @@ The figures below were generated from the <code>[example data](https://github.co
 </td>
 
 <td align="center"><code>[2,4]</code></td>
-<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Examples/Images/Visualization/tic.png" width="100%"/></td>	
+<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/tic.png" width="100%"/></td>	
 
 </tr>
 <tr>
@@ -228,7 +228,7 @@ The figures below were generated from the <code>[example data](https://github.co
 </td>
 
 <td align="center"><code>'all'</code></td>
-<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Examples/Images/Visualization/ions.png" width="100%"/></td>
+<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/ions.png" width="100%"/></td>
 
 </tr>
 <tr></tr>
@@ -239,7 +239,7 @@ The figures below were generated from the <code>[example data](https://github.co
 </td>
 
 <td align="center"><code>[4,10]</code></td>
-<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Examples/Images/Visualization/xic.png" width="100%"/></td>
+<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/xic.png" width="100%"/></td>
 
 </tr>
 <tr>
@@ -254,7 +254,7 @@ The figures below were generated from the <code>[example data](https://github.co
 </td>
 
 <td align="center"><code>'stacked'</code></td>
-<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Examples/Images/Visualization/stacked.png" width="100%"/></td>
+<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/stacked.png" width="100%"/></td>
 
 </tr>
 <tr></tr>
@@ -265,7 +265,7 @@ The figures below were generated from the <code>[example data](https://github.co
 </td>
 
 <td align="center"><code>'overlaid'</code></td>
-<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Examples/Images/Visualization/full.png" width="100%"/></td>	
+<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/full.png" width="100%"/></td>	
 
 </tr>
 <tr>
@@ -280,7 +280,7 @@ The figures below were generated from the <code>[example data](https://github.co
 </td>
 
 <td align="center"><code>'normalized'</code></td>
-<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Examples/Images/Visualization/normalized.png" width="100%"/></td>
+<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/normalized.png" width="100%"/></td>
 
 </tr>
 <tr></tr>
@@ -291,7 +291,7 @@ The figures below were generated from the <code>[example data](https://github.co
 </td>
 
 <td align="center"><code>'full'</code></td>
-<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Examples/Images/Visualization/full.png" width="100%"/></td>	
+<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/full.png" width="100%"/></td>	
 
 </tr>
 <tr>
@@ -306,7 +306,7 @@ The figures below were generated from the <code>[example data](https://github.co
 </td>
 
 <td align="center"><code>[10,30]</code></td>
-<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Examples/Images/Visualization/xlim.png" width="100%"/></td>		
+<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/xlim.png" width="100%"/></td>		
 
 </tr>
 <tr></tr>
@@ -317,7 +317,7 @@ The figures below were generated from the <code>[example data](https://github.co
 </td>
 
 <td align="center"><code>[2000,20000]</code></td>
-<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Examples/Images/Visualization/ylim.png" width="100%"/></td>
+<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/ylim.png" width="100%"/></td>
 
 </tr>
 <tr>
@@ -332,7 +332,7 @@ The figures below were generated from the <code>[example data](https://github.co
 </td>
 
 <td align="center"><code>'on'</code></td>
-<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Examples/Images/Visualization/legend.png" width="100%"/></td>
+<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/legend.png" width="100%"/></td>
 
 </tr>
 <tr>
@@ -347,7 +347,7 @@ The figures below were generated from the <code>[example data](https://github.co
 </td>
 
 <td align="center"><code>'gray'</code></td>
-<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Examples/Images/Visualization/colorgray.png" width="100%"/></td>
+<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/colorgray.png" width="100%"/></td>
 
 </tr>
 <tr></tr>
@@ -358,7 +358,7 @@ The figures below were generated from the <code>[example data](https://github.co
 </td>
 
 <td align="center"><code>'copper'</code></td>
-<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Examples/Images/Visualization/colorcopper.png" width="100%"/></td>
+<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/colorcopper.png" width="100%"/></td>
 
 </tr>
 <tr></tr>
@@ -369,7 +369,7 @@ The figures below were generated from the <code>[example data](https://github.co
 </td>
 
 <td align="center"><code>'winter'</code></td>
-<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Examples/Images/Visualization/colorwinter.png" width="100%"/></td>
+<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/colorwinter.png" width="100%"/></td>
 
 </tr>
 <tr></tr>
@@ -380,7 +380,7 @@ The figures below were generated from the <code>[example data](https://github.co
 </td>
 
 <td align="center"><code>'hsv'</code></td>
-<td valign="middle" align="center" style="width:65%"><img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Examples/Images/Visualization/colorhsv.png" width="100%"/></td>	
+<td valign="middle" align="center" style="width:65%"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/colorhsv.png" width="100%"/></td>	
 
 </tr>
 <tr></tr>
@@ -391,7 +391,7 @@ The figures below were generated from the <code>[example data](https://github.co
 </td>
 
 <td align="center"><code>'jet'</code></td>
-<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Examples/Images/Visualization/colorjet.png" width="100%"/></td>
+<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/colorjet.png" width="100%"/></td>
 
 </tr>
 
@@ -414,7 +414,7 @@ The figures below were generated from the <code>[example data](https://github.co
 <code>'on'</code>
 </td>
 
-<td valign="middle" align="center" style="width:65%"><img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Examples/Images/Visualization/stacked_normalized_legend.png" width="100%"/></td>	
+<td valign="middle" align="center" style="width:65%"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/stacked_normalized_legend.png" width="100%"/></td>	
 
 </tr>
 <tr></tr>
@@ -435,7 +435,7 @@ The figures below were generated from the <code>[example data](https://github.co
 <code>'hsv'</code>
 </td>
 
-<td valign="middle" align="center" style="width:65%"><img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Examples/Images/Visualization/ions_xlim_legend_hsv.png" width="100%"/></td>	
+<td valign="middle" align="center" style="width:65%"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/ions_xlim_legend_hsv.png" width="100%"/></td>	
 
 </tr>
 <tr></tr>
@@ -458,7 +458,7 @@ The figures below were generated from the <code>[example data](https://github.co
 <code>'copper'</code><br>
 </td>
 
-<td valign="middle" align="center" style="width:65%"><img src="https://raw.githubusercontent.com/chemplexity/chromatography/master/Examples/Images/Visualization/ions_scale_xlim_legend_colormap.png" width="100%"/></td>	
+<td valign="middle" align="center" style="width:65%"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/ions_scale_xlim_legend_colormap.png" width="100%"/></td>	
 
 </tr>
 <tr></tr>
