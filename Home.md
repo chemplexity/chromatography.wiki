@@ -1,14 +1,15 @@
-<b>Chromatography Toolbox</b> is a collection of methods and algorithms for processing chromatography data in MATLAB.
+<b>Chromatography Toolbox</b> (<code>v0.1.2</code>) is a collection of methods and algorithms for processing chromatography data in MATLAB.
 
 ###Table of Contents
    1. [Initialize](#initialize)
    2. [Import](#import)
    3. [Baseline](#baseline)
-   4. [Integrate](#integrate)
-   5. [Visualize](#visualize)
+   4. [Smooth](#smooth)
+   5. [Integrate](#integrate)
+   6. [Visualize](#visualize)
 
 ###<a name="initialize">Initialize</a>
-Initialize the <code>Chromatography</code> class to use any of the following methods: <a href="https://github.com/chemplexity/chromatography/wiki/Import"><code>import</code></a>, <a href="https://github.com/chemplexity/chromatography/wiki/Baseline"><code>baseline</code></a>, <a href="https://github.com/chemplexity/chromatography/wiki/Integrate"><code>integrate</code></a>, <a href="https://github.com/chemplexity/chromatography/wiki/Visualize"><code>visualize</code></a>.
+Initialize the <code>Chromatography</code> class to use any of the following methods: <a href="https://github.com/chemplexity/chromatography/wiki/Import"><code>import</code></a>, <a href="https://github.com/chemplexity/chromatography/wiki/Baseline"><code>baseline</code></a>, <a href="https://github.com/chemplexity/chromatography/wiki/Smooth"><code>smooth</code></a>, <a href="https://github.com/chemplexity/chromatography/wiki/Integrate"><code>integrate</code></a>, <a href="https://github.com/chemplexity/chromatography/wiki/Visualize"><code>visualize</code></a>.
 
 ````matlab
 obj = Chromatography
@@ -26,6 +27,13 @@ Perform baseline correction with the <code>baseline</code> method.
 
 ````matlab
 data = obj.baseline(data, 'OptionName', optionvalue)
+````
+
+###<a name="smooth" href="https://github.com/chemplexity/chromatography/wiki/Smooth">Smooth</a>  
+Smooth raw data with the <code>smooth</code> method.
+
+````matlab
+data = obj.smooth(data, 'OptionName', optionvalue)
 ````
 
 ###<a name="integrate" href="https://github.com/chemplexity/chromatography/wiki/Integrate">Integrate</a>  
