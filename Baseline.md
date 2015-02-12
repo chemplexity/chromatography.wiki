@@ -184,7 +184,7 @@ Manually set the parameters used for baseline calculation using the <a href="#sm
 
 <td align="center"><b>10<sup>-6</sup></b></td>
 <td align="center"><b>10<sup>-1</sup></b></td>
-<td align="center"><b>10<sup>-3</sup></b></td>
+<td align="center"><b>10<sup>-4</sup></b></td>
 
 </tr>
 </table>
