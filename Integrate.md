@@ -1,6 +1,6 @@
 #[Integrate](#integrate)
 
-The integrate method provides information about peaks such as: retention time, area, width, height and the curve fitting results. This information is determined through curve fitting analysis with an <a href="#integrate_references">exponential-gaussian hybrid model</a>.
+The <code>integrate</code> method performs curve fitting analysis using an <a href="#integrate_references">exponential-gaussian hybrid model</a>, returning the following peak information: time, width, height, area, and calculated fit. 
 
 ##Contents
 1. <a href="#integrate_syntax">Syntax</a>
@@ -60,7 +60,7 @@ Structure containing chromatography data
 </td>
 
 <td align="justify">
-Selects all <code>samples</code> in <code><a href="#data">data</a></code>
+Select all <code>samples</code> in <code><a href="#data">data</a></code>
 </td>
 
 </tr>
@@ -88,7 +88,7 @@ Row index of <code>samples</code> in <code><a href="#data">data</a></code>
 </td>
 
 <td align="justify">
-Selects all <code>ion chromatograms</code> in <code><a href="#samples">samples</a></code>
+Select all <code>ion chromatograms</code> in <code><a href="#samples">samples</a></code>
 </td>
 
 </tr>
@@ -100,7 +100,7 @@ Selects all <code>ion chromatograms</code> in <code><a href="#samples">samples</
 </td>
 
 <td align="justify">
-Selects all <code>total ion chromatograms</code> in <code><a href="#samples">samples</a></code>
+Select all <code>total ion chromatograms</code> in <code><a href="#samples">samples</a></code>
 </td>
 
 </tr>
@@ -128,7 +128,7 @@ Column index of <code>ion chromatograms</code> in <code><a href="#samples">sampl
 </td>
 
 <td align="justify">
-Sets the <code>center</code> of window to search for peaks
+Set the <code>center</code> of window to search for peaks
 </td>
 
 </tr>
@@ -145,7 +145,7 @@ Sets the <code>center</code> of window to search for peaks
 </td>
 
 <td align="justify">
-Sets the <code>width</code> of window to search for peaks
+Set the <code>width</code> of window to search for peaks
 </td>
 
 </tr>
@@ -161,7 +161,7 @@ Sets the <code>width</code> of window to search for peaks
 </td>
 
 <td align="justify">
-Clears existing peak data before saving results
+Clear existing peak data before saving results
 </td>
 
 </tr>
@@ -173,7 +173,7 @@ Clears existing peak data before saving results
 </td>
 
 <td align="justify">
-Appends results to existing peak data
+Append results to existing peak data
 </td>
 
 </tr>
