@@ -1,7 +1,7 @@
 
 #[Baseline](#baseline)
 
-The <code>baseline</code> method uses an <a href="#baseline_references">asymmetric least squares</a> approach for baseline correction. The <code>baseline</code> method accepts chromatograms from your chromatography <code>data</code> and returns a global baseline for each signal.
+The <code>baseline</code> method uses an <a href="#baseline_references">asymmetric least squares</a> approach for baseline correction. The <code>baseline</code> method takes chromatograms from your chromatography <code>data</code> and returns a global baseline for each signal.
 
 ##Contents
 1. <a href="#baseline_syntax">Syntax</a>
@@ -61,7 +61,7 @@ Structure containing chromatography data
 </td>
 
 <td align="justify">
-Selects all <code>samples</code> in <code><a href="#data">data</a></code>
+Select all <code>samples</code> in <code><a href="#data">data</a></code>
 </td>
 
 </tr>
@@ -89,7 +89,7 @@ Row index of <code>samples</code> in <code><a href="#data">data</a></code>
 </td>
 
 <td align="justify">
-Selects all <code>ion chromatograms</code> in <code><a href="#samples">samples</a></code>
+Select all <code>ion chromatograms</code> in <code><a href="#samples">samples</a></code>
 </td>
 
 </tr>
@@ -101,7 +101,7 @@ Selects all <code>ion chromatograms</code> in <code><a href="#samples">samples</
 </td>
 
 <td align="justify">
-Selects all <code>total ion chromatograms</code> in <code><a href="#samples">samples</a></code>
+Select all <code>total ion chromatograms</code> in <code><a href="#samples">samples</a></code>
 </td>
 
 </tr>
@@ -129,7 +129,7 @@ Column index of <code>ion chromatograms</code> in <code><a href="#samples">sampl
 </td>
 
 <td align="justify">
-Sets the <code>smoothness</code> parameter to desired value
+Set the <code>smoothness</code> parameter to specified value
 </td>
 
 </tr>
@@ -146,7 +146,7 @@ Sets the <code>smoothness</code> parameter to desired value
 </td>
 
 <td align="justify">
-Sets the <code>asymmetry</code> parameter to desired value
+Set the <code>asymmetry</code> parameter to specified value
 </td>
 
 </tr>
@@ -193,15 +193,13 @@ Manually set the parameters used for baseline calculation using the <a href="#sm
 <tr>
 
 <td colspan="2" rowspan="3" align="center" width="1%"><b>Parameter</b></td>
-<td colspan="3" align="center"><a href="#smoothness"><code>'smoothness'</code></a></td>
+<td colspan="1" align="center"><a href="#smoothness"><code>'smoothness'</code></a></td>
 
 </tr>
 <tr></tr>
 <tr>
 
-<td align="center"><b>10<sup>3</sup></b></td>
 <td align="center"><b>10<sup>6</sup></b></td>
-<td align="center"><b>10<sup>9</sup></b></td>
 
 </tr>
 <tr></tr>
@@ -210,27 +208,21 @@ Manually set the parameters used for baseline calculation using the <a href="#sm
 <td rowspan="5" align="center"><a href="#asymmetry"><code>'asymmetry'</code></a></td>
 
 <td align="center"><b>10<sup>-1</sup></b></td>
-<td align="center" valign="middle"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Baseline/s3a-1.png" width="100%"/></td>
 <td align="center" valign="middle"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Baseline/s6a-1.png" width="100%"/></td>
-<td align="center" valign="middle"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Baseline/s9a-1.png" width="100%"/></td>
 
 </tr>
 <tr></tr>
 <tr>
 
 <td align="center"><b>10<sup>-3</sup></b></td>
-<td align="center" valign="middle"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Baseline/s3a-3.png" width="100%"/></td>
 <td align="center" valign="middle"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Baseline/s6a-3.png" width="100%"/></td>
-<td align="center" valign="middle"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Baseline/s9a-3.png" width="100%"/></td>
 
 </tr>
 <tr></tr>
 <tr>
 
 <td align="center"><b>10<sup>-6</sup></b></td>
-<td align="center" valign="middle"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Baseline/s3a-6.png" width="100%"/></td>
 <td align="center" valign="middle"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Baseline/s6a-6.png" width="100%"/></td>
-<td align="center" valign="middle"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Baseline/s9a-6.png" width="100%"/></td>
 
 </tr>
 </table>
