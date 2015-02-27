@@ -1,4 +1,4 @@
-<b>Chromatography Toolbox</b> (<code>v0.1.2</code>) is a collection of methods and algorithms for processing chromatography data in MATLAB.
+<b>Chromatography Toolbox</b> (<code>v0.1.3</code>) is a collection of methods and algorithms for processing chromatography data in MATLAB.
 
 ###Table of Contents
    1. [Initialize](#initialize)
