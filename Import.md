@@ -1,7 +1,7 @@
 
 #[Import](#import)
 
-Use the <code>import</code> method to load your data into the MATLAB workspace. Supported file extensions are listed in the chart <a href="#import_compatibility">below</a>.
+Use the <code>import</code> method to load raw data into the MATLAB workspace. Supported file extensions are listed in the chart <a href="#import_compatibility">below</a>.
 
 ##Contents
 1. <a href="#import_syntax">Syntax</a></b>
@@ -34,7 +34,7 @@ data = obj.import(filetype, 'OptionName', optionvalue,...)
 </td>
 
 <td align="justify">
-Supported <a href="#import_compatibility">file extension</a> (e.g. <code>'.CDF'</code>, <code>'.D'</code>)
+Supported <a href="#import_compatibility">file extension</a> (e.g. <code>'.CDF'</code>, <code>'.D'</code>, <code>'.RAW'</code>)
 </td>
 
 </tr>
@@ -69,6 +69,23 @@ Append new data to an existing data structure
 <tr>
 
 <td align="center" rowspan="1">
+<code><a name="append">'precision'</a></code>
+</td>
+
+<td align="center">
+<i>integer</i>
+</td>
+
+<td align="justify">
+Maximum number of decimal places allowed for m/z values
+</td>
+
+</tr>
+
+<tr></tr>
+<tr>
+
+<td align="center" rowspan="1">
 <code><a name="progress">'progress'</a></code>
 </td>
 
@@ -95,9 +112,11 @@ Displays import progress in the command window
 <tr></tr>
 <tr>
 
-<td align="center" valign="middle" rowspan="7">
+<td align="center" valign="middle" rowspan="3">
 <code>Agilent</code>
 </td>
+
+
 
 <td align="center" valign="middle" rowspan="3">
 <code>.D</code>
@@ -105,53 +124,37 @@ Displays import progress in the command window
 
 <td align="center">HPLC</td>
 <td align="center" valign="middle" rowspan="3">MS</td>
-<td align="center">6130</td>
+<td align="center"><code>6100 Series</code></td>
 
 </tr>
 <tr></tr>
 <tr>
 
 <td align="center">GC</td>
-<td align="center">5973</td>
+<td align="center"><code>5970 Series</code></td>
 
 </tr>
 <tr></tr>
 <tr>
 
 <td align="center" valign="middle" rowspan="3">
-<code>.MS</code>
-</td>
-
-<td align="center">HPLC</td>
-<td align="center" valign="middle" rowspan="3">MS</td>
-<td align="center">6130</td>
-
-</tr>
-<tr></tr>
-<tr>
-
-<td align="center">GC</td>
-<td align="center">5973</td>
-
-</tr>
-<tr></tr>
-<tr>
-
-<td align="center" valign="middle" rowspan="1">
 	<code>Thermo</code>
 </td>
 
-<td align="center" valign="middle" rowspan="1">
+<td align="center" valign="middle" rowspan="3">
 	<code>.RAW</code>
 </td>
 
-<td align="center">HPLC</td>
+<td align="center" valign="middle" rowspan="3">HPLC</td>
 <td align="center" valign="middle" rowspan="1">MS</td>
 
-<td align="center" valign="middle" rowspan="1">
-	LCQ Deca XP
+<td align="center" valign="middle" rowspan="3">
+	<code>LCQ XP</code>, <code>LTQ XL</code>
 </td>
 
+</tr>
+<tr></tr>
+<td align="center" valign="middle" rowspan="1">MS/MS</td>
 </tr>
 <tr></tr>
 <tr>
@@ -168,7 +171,7 @@ Displays import progress in the command window
 <td align="center" valign="middle" rowspan="3">MS</td>
 
 <td align="center" valign="middle" rowspan="3">
-	<code>Agilent</code>, <code>Thermo</code>
+	<code>Agilent</code>, <code>Thermo</code>, <code>Bruker</code>, <code>Waters</code>
 </td>
 
 </tr>
