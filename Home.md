@@ -9,7 +9,8 @@
    6. [Visualize](#visualize)
 
 ###<a name="initialize">Initialize</a>
-Initialize the <code>Chromatography</code> class to use any of the following methods: <a href="https://github.com/chemplexity/chromatography/wiki/Import"><code>import</code></a>, <a href="https://github.com/chemplexity/chromatography/wiki/Baseline"><code>baseline</code></a>, <a href="https://github.com/chemplexity/chromatography/wiki/Smooth"><code>smooth</code></a>, <a href="https://github.com/chemplexity/chromatography/wiki/Integrate"><code>integrate</code></a>, <a href="https://github.com/chemplexity/chromatography/wiki/Visualize"><code>visualize</code></a>.
+Initialize the <code>Chromatography</code> class to use any of the following methods: <a href="https://github.com/chemplexity/chromatography/wiki/Import"><code>import</code></a>, <a 
+href="https://github.com/chemplexity/chromatography/wiki/Centroid"><code>centroid</code></a>, <a href="https://github.com/chemplexity/chromatography/wiki/Baseline"><code>baseline</code></a>, <a href="https://github.com/chemplexity/chromatography/wiki/Smooth"><code>smooth</code></a>, <a href="https://github.com/chemplexity/chromatography/wiki/Integrate"><code>integrate</code></a>, <a href="https://github.com/chemplexity/chromatography/wiki/Visualize"><code>visualize</code></a>.
 
 ````matlab
 obj = Chromatography
