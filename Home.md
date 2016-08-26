@@ -1,4 +1,4 @@
-<b>Chromatography Toolbox</b> (<code>v0.1.4</code>) is a collection of methods and algorithms for processing chromatography data in MATLAB.
+<b>Chromatography Toolbox</b> (<code>v0.1.51</code>) provides command line data processing methods for chromatography and mass spectrometry data in MATLAB.
 
 ###Table of Contents
    1. [Initialize](#initialize)
@@ -17,7 +17,7 @@ obj = Chromatography
 ````
 
 ###<a name="import" href="https://github.com/chemplexity/chromatography/wiki/Import">Import</a>  
-Import data into the MATLAB workspace with the <code>import</code> method.
+Import raw data into the MATLAB workspace with the <code>import</code> method. Supported formats include: Agilent (.D), Thermo (.RAW), and netCDF (.CDF).
 
 ````matlab
 data = obj.import(filetype, 'OptionName', optionvalue)
