@@ -1,20 +1,20 @@
-#[Visualize](#visualize)
+# [Visualize](#visualize)
 
 Use the <code>visualize</code> method to generate publication quality figures from your chromatography data.
 
-##Contents
+## Contents
 1. <a href="#visualization_syntax">Syntax</a></b>
 2. <a href="#visualization_input">Input</a></b>
 3. <a href="#visualization_options">Options</a></b>
 4. <a href="#visualization_examples">Examples</a></b>
 
-##<a name="visualization_syntax">Syntax</a>
+## <a name="visualization_syntax">Syntax</a>
 
 ````matlab
-fig = obj.visualize(data, 'OptionName', optionvalue,...)
+fig = obj.visualize(data, 'OptionName', optionvalue)
 ````
 
-##<a name="visualization_input">Input</a>
+## <a name="visualization_input">Input</a>
 
 <table border="0" align="center" width="100%">
 <th>Name</th>
@@ -25,7 +25,7 @@ fig = obj.visualize(data, 'OptionName', optionvalue,...)
 
 <tr>
 
-<td align="center" rowspan="1"><code><a name="data">'data'</a></code></td>
+<td align="center" rowspan="1"><code><a name="data">data</a></code></td>
 
 <td align="center"><i>structure</i></td>
 <td align="justify">Structure containing chromatography data</td>
@@ -34,7 +34,7 @@ fig = obj.visualize(data, 'OptionName', optionvalue,...)
 
 </table>
 
-##<a name="visualization_options">Options</a>
+## <a name="visualization_options">Options</a>
 
 <table border="0" align="center" width="100%">
 
@@ -180,7 +180,7 @@ fig = obj.visualize(data, 'OptionName', optionvalue,...)
 <tr></tr>
 </table>
 
-##<a name="visualization_examples">Examples</a>
+## <a name="visualization_examples">Examples</a>
 
 The figures below were generated from the <code>[example data](https://github.com/chemplexity/chromatography/tree/master/Examples/Data)</code> included with this toolbox.
 
