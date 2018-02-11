@@ -17,7 +17,7 @@ obj = Chromatography
 ````
 
 ### <a name="import" href="https://github.com/chemplexity/chromatography/wiki/Import">Import</a>  
-Import raw data into the MATLAB workspace with the <code>import</code> function. Supported formats include: Agilent (`.D`), Thermo (`.RAW`), and netCDF (`.CDF`).
+Import raw data into the MATLAB workspace with the <code>import</code> function. Supported file formats include: Agilent (`.D`), Thermo (`.RAW`), and netCDF (`.CDF`).
 
 ````matlab
 data = obj.import(filetype, 'OptionName', optionvalue)
