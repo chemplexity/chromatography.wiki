@@ -346,7 +346,7 @@ The figures below were generated from the <code>[example data](https://github.co
 </td>
 
 <td align="center"><code>'gray'</code></td>
-<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/colorgray.png" width="100%"/></td>
+<td valign="middle" align="center"><img src="https://i.imgur.com/jhm7B24.png" width="100%"/></td>
 
 </tr>
 <tr></tr>
@@ -357,7 +357,7 @@ The figures below were generated from the <code>[example data](https://github.co
 </td>
 
 <td align="center"><code>'copper'</code></td>
-<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/colorcopper.png" width="100%"/></td>
+<td valign="middle" align="center"><img src="https://i.imgur.com/onSPiMo.png" width="100%"/></td>
 
 </tr>
 <tr></tr>
@@ -368,7 +368,7 @@ The figures below were generated from the <code>[example data](https://github.co
 </td>
 
 <td align="center"><code>'winter'</code></td>
-<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/colorwinter.png" width="100%"/></td>
+<td valign="middle" align="center"><img src="https://i.imgur.com/gbn31jd.png" width="100%"/></td>
 
 </tr>
 <tr></tr>
@@ -379,7 +379,7 @@ The figures below were generated from the <code>[example data](https://github.co
 </td>
 
 <td align="center"><code>'hsv'</code></td>
-<td valign="middle" align="center" style="width:65%"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/colorhsv.png" width="100%"/></td>	
+<td valign="middle" align="center" style="width:65%"><img src="https://i.imgur.com/sOqovx6.png" width="100%"/></td>	
 
 </tr>
 <tr></tr>
@@ -390,7 +390,7 @@ The figures below were generated from the <code>[example data](https://github.co
 </td>
 
 <td align="center"><code>'jet'</code></td>
-<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/colorjet.png" width="100%"/></td>
+<td valign="middle" align="center"><img src="https://i.imgur.com/cb6bswa.png" width="100%"/></td>
 
 </tr>
 
@@ -413,7 +413,7 @@ The figures below were generated from the <code>[example data](https://github.co
 <code>'on'</code>
 </td>
 
-<td valign="middle" align="center" style="width:65%"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/stacked_normalized_legend.png" width="100%"/></td>	
+<td valign="middle" align="center" style="width:65%"><img src="https://i.imgur.com/G7AQqId.png" width="100%"/></td>	
 
 </tr>
 <tr></tr>
@@ -434,7 +434,7 @@ The figures below were generated from the <code>[example data](https://github.co
 <code>'hsv'</code>
 </td>
 
-<td valign="middle" align="center" style="width:65%"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/ions_xlim_legend_hsv.png" width="100%"/></td>	
+<td valign="middle" align="center" style="width:65%"><img src="https://i.imgur.com/6fN5nuu.png" width="100%"/></td>	
 
 </tr>
 <tr></tr>
@@ -457,7 +457,7 @@ The figures below were generated from the <code>[example data](https://github.co
 <code>'copper'</code><br>
 </td>
 
-<td valign="middle" align="center" style="width:65%"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/ions_scale_xlim_legend_colormap.png" width="100%"/></td>	
+<td valign="middle" align="center" style="width:65%"><img src="https://i.imgur.com/B6ZAf5y.png" width="100%"/></td>	
 
 </tr>
 <tr></tr>
