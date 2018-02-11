@@ -1,21 +1,21 @@
-#[Integrate](#integrate)
+# [Integrate](#integrate)
 
 The <code>integrate</code> method performs curve fitting analysis using an <a href="#integrate_references">exponential-gaussian hybrid model</a>, returning the following peak information: time, width, height, area, and calculated fit. 
 
-##Contents
+## Contents
 1. <a href="#integrate_syntax">Syntax</a>
 2. <a href="#integrate_input">Input</a>
 3. <a href="#integrate_options">Options</a>
 4. <a href="#integrate_examples">Examples</a>
 5. <a href="#integrate_references">References</a>
 
-##<a name="integrate_syntax">Syntax</a>
+## <a name="integrate_syntax">Syntax</a>
 
 ````matlab
-data = obj.integrate(data, 'OptionName', optionvalue,...)
+data = obj.integrate(data, 'OptionName', optionvalue)
 ````
 
-##<a name="integrate_input">Input</a>
+## <a name="integrate_input">Input</a>
 
 <table border="0" align="center" width="100%">
 <th>Name</th>
@@ -26,7 +26,7 @@ data = obj.integrate(data, 'OptionName', optionvalue,...)
 <tr>
 
 <td align="center" rowspan="1">
-<code><a name="data">'data'</a></code>
+<code><a name="data">data</a></code>
 </td>
 
 <td align="center">
@@ -40,7 +40,7 @@ Structure containing chromatography data
 </tr>
 </table>
 
-##<a name="integrate_options">Options</a>
+## <a name="integrate_options">Options</a>
 
 <table border="0" align="center" width="100%">
 
@@ -191,7 +191,7 @@ Replace last results with most recent peak data
 </tr>
 </table>
 
-##<a name="integrate_examples">Examples</a>
+## <a name="integrate_examples">Examples</a>
 
 <table border="0" align="center" style="width:100%">
 
@@ -260,6 +260,6 @@ Replace last results with most recent peak data
 
 </table>
 
-##<a name="integrate_references">References</a>
+## <a name="integrate_references">References</a>
 
 * <a href="http://www.sciencedirect.com/science/article/pii/S0021967301005945"> K. Lan, et. al. Journal of Chromatography A, 915 (2001) 1</a>
