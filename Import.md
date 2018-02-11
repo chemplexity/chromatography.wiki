@@ -12,7 +12,7 @@ Use the <code>import</code> method to load raw data into the MATLAB workspace. S
 ## <a name="import_syntax">Syntax</a>
 
 ````matlab
-data = obj.import(filetype, 'OptionName', optionvalue,...)
+data = obj.import(filetype, 'OptionName', optionvalue)
 ````
 
 ## <a name="import_input">Input (required)</a>
