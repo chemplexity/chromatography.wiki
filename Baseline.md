@@ -13,7 +13,7 @@ The <code>baseline</code> method uses an <a href="#baseline_references">asymmetr
 ## <a name="baseline_syntax">Syntax</a>
 
 ````matlab
-data = obj.baseline(data, 'OptionName', optionvalue,...)
+data = obj.baseline(data, 'OptionName', optionvalue)
 ````
 
 ## <a name="baseline_input">Input</a>
