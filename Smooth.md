@@ -1,22 +1,22 @@
 
-#[Smooth](#smooth)
+# [Smooth](#smooth)
 
 The <code>smooth</code> method uses an <a href="#smoothing_references">asymmetric least squares</a> approach for signal smoothing.  
 
-##Contents
+## Contents
 1. <a href="#smoothing_syntax">Syntax</a>
 2. <a href="#smoothing_input">Input</a>
 3. <a href="#smoothing_options">Options</a>
 4. <a href="#smoothing_examples">Examples</a>
 5. <a href="#smoothing_references">References</a>
 
-##<a name="smoothing_syntax">Syntax</a>
+## <a name="smoothing_syntax">Syntax</a>
 
 ````matlab
-data = obj.smooth(data, 'OptionName', optionvalue,...)
+data = obj.smooth(data, 'OptionName', optionvalue)
 ````
 
-##<a name="smoothing_input">Input</a>
+## <a name="smoothing_input">Input</a>
 
 <table border="0" align="center" width="100%">
 <th>Name</th>
@@ -27,7 +27,7 @@ data = obj.smooth(data, 'OptionName', optionvalue,...)
 <tr>
 
 <td align="center" rowspan="1">
-<code><a name="data">'data'</a></code>
+<code><a name="data">data</a></code>
 </td>
 
 <td align="center">
@@ -41,7 +41,7 @@ Structure containing chromatography data
 </tr>
 </table>
 
-##<a name="baseline_options">Options</a>
+## <a name="baseline_options">Options</a>
 
 <table border="0" align="center" width="100%">
 
@@ -90,6 +90,6 @@ Structure containing chromatography data
 
 </tr></table>
 
-##<a name="smoothing_references">References</a>
+## <a name="smoothing_references">References</a>
 
 * <a href="http://pubs.acs.org/doi/abs/10.1021/ac034173t">P.H.C. Eilers, Analytical Chemistry, 75 (2003) 3631</a>
