@@ -32,7 +32,7 @@ data = obj.import('.D');
 % Import NetCDF '.CDF' files and append data to an existing data structure
 data = obj.import('.CDF', 'append', data);
 
-% Import Thermo '.RAW' file without status updates in the command window
+% Import Thermo '.RAW' files without status updates in the command window
 data = obj.import('.RAW', 'progress', 'off');
 ````
 
