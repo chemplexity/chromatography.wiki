@@ -1,6 +1,6 @@
 # [Visualize](#visualize)
 
-Use the <code>visualize</code> method to generate publication quality figures from your chromatography data.
+Use the <code>visualize</code> function to quickly plot chromatography data or generate publication quality figures.
 
 ## Contents
 1. <a href="#visualization_syntax">Syntax</a></b>
@@ -202,7 +202,7 @@ The figures below were generated from the <code>[example data](https://github.co
 </td>
 
 <td align="center"><code>'all'</code></td>
-<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/samples.png" width="100%"/></td>
+<td valign="middle" align="center"><img src="https://i.imgur.com/pZzix7W.png" width="100%"/></td>
 
 </tr>
 <tr></tr>
@@ -213,8 +213,7 @@ The figures below were generated from the <code>[example data](https://github.co
 </td>
 
 <td align="center"><code>[2,4]</code></td>
-<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/tic.png" width="100%"/></td>	
-
+<td valign="middle" align="center"><img src="https://i.imgur.com/Mnglynl.png" width="100%"/></td>	
 </tr>
 <tr>
 
@@ -228,7 +227,7 @@ The figures below were generated from the <code>[example data](https://github.co
 </td>
 
 <td align="center"><code>'all'</code></td>
-<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/ions.png" width="100%"/></td>
+<td valign="middle" align="center"><img src="https://i.imgur.com/2MImKxa.png" width="100%"/></td>
 
 </tr>
 <tr></tr>
@@ -239,7 +238,7 @@ The figures below were generated from the <code>[example data](https://github.co
 </td>
 
 <td align="center"><code>[4,10]</code></td>
-<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/xic.png" width="100%"/></td>
+<td valign="middle" align="center"><img src="https://i.imgur.com/Rczyueq.png" width="100%"/></td>
 
 </tr>
 <tr>
@@ -254,7 +253,7 @@ The figures below were generated from the <code>[example data](https://github.co
 </td>
 
 <td align="center"><code>'stacked'</code></td>
-<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/stacked.png" width="100%"/></td>
+<td valign="middle" align="center"><img src="https://i.imgur.com/tWP9I7G.png" width="100%"/></td>
 
 </tr>
 <tr></tr>
@@ -265,7 +264,7 @@ The figures below were generated from the <code>[example data](https://github.co
 </td>
 
 <td align="center"><code>'overlaid'</code></td>
-<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/full.png" width="100%"/></td>	
+<td valign="middle" align="center"><img src="https://i.imgur.com/acWzZ5l.png" width="100%"/></td>	
 
 </tr>
 <tr>
@@ -280,7 +279,7 @@ The figures below were generated from the <code>[example data](https://github.co
 </td>
 
 <td align="center"><code>'normalized'</code></td>
-<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/normalized.png" width="100%"/></td>
+<td valign="middle" align="center"><img src="https://i.imgur.com/8H1E1ZT.png" width="100%"/></td>
 
 </tr>
 <tr></tr>
@@ -291,7 +290,7 @@ The figures below were generated from the <code>[example data](https://github.co
 </td>
 
 <td align="center"><code>'full'</code></td>
-<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/full.png" width="100%"/></td>	
+<td valign="middle" align="center"><img src="https://i.imgur.com/RpvCCi7.png" width="100%"/></td>	
 
 </tr>
 <tr>
@@ -306,7 +305,7 @@ The figures below were generated from the <code>[example data](https://github.co
 </td>
 
 <td align="center"><code>[10,30]</code></td>
-<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/xlim.png" width="100%"/></td>		
+<td valign="middle" align="center"><img src="https://i.imgur.com/3EKzetQ.png" width="100%"/></td>		
 
 </tr>
 <tr></tr>
@@ -317,7 +316,7 @@ The figures below were generated from the <code>[example data](https://github.co
 </td>
 
 <td align="center"><code>[2000,20000]</code></td>
-<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/ylim.png" width="100%"/></td>
+<td valign="middle" align="center"><img src="https://i.imgur.com/6uwkGOJ.png" width="100%"/></td>
 
 </tr>
 <tr>
@@ -332,7 +331,7 @@ The figures below were generated from the <code>[example data](https://github.co
 </td>
 
 <td align="center"><code>'on'</code></td>
-<td valign="middle" align="center"><img src="https://raw.githubusercontent.com/chemplexity/chemplexity.github.io/master/_includes/images/Visualization/legend.png" width="100%"/></td>
+<td valign="middle" align="center"><img src="https://i.imgur.com/jsfJh7z.png" width="100%"/></td>
 
 </tr>
 <tr>
