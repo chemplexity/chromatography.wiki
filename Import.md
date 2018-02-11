@@ -1,21 +1,21 @@
 
-#[Import](#import)
+# [Import](#import)
 
 Use the <code>import</code> method to load raw data into the MATLAB workspace. Supported file extensions are listed in the chart <a href="#import_compatibility">below</a>.
 
-##Contents
+## Contents
 1. <a href="#import_syntax">Syntax</a></b>
 2. <a href="#import_input">Input</a></b>
 3. <a href="#import_options">Options</a></b>
 4. <a href="#import_compatibility">Compatibility</a></b>
 
-##<a name="import_syntax">Syntax</a>
+## <a name="import_syntax">Syntax</a>
 
 ````matlab
 data = obj.import(filetype, 'OptionName', optionvalue,...)
 ````
 
-##<a name="import_input">Input</a>
+## <a name="import_input">Input (required)</a>
 
 <table border="0" align="center" width="100%">
 <th>Name</th>
@@ -26,7 +26,7 @@ data = obj.import(filetype, 'OptionName', optionvalue,...)
 <tr>
 
 <td align="center" rowspan="1">
-<code><a name="filetype">'filetype'</a></code>
+<code><a name="filetype">filetype</a></code>
 </td>
 
 <td align="center">
@@ -34,13 +34,13 @@ data = obj.import(filetype, 'OptionName', optionvalue,...)
 </td>
 
 <td align="justify">
-Supported <a href="#import_compatibility">file extension</a> (e.g. <code>'.CDF'</code>, <code>'.D'</code>, <code>'.RAW'</code>)
+Supported <a href="#import_compatibility">file extensions</a> (e.g. <code>'.CDF'</code>, <code>'.D'</code>, <code>'.RAW'</code>)
 </td>
 
 </tr>
 </table>
 
-##<a name="import_options">Options</a>
+## <a name="import_options">Options</a>
 
 <table border="0" align="center" width="100%">
 
@@ -100,7 +100,7 @@ Displays import progress in the command window
 </tr>
 </table>
 
-##<a name="import_compatibility">Compatibility</a>
+## <a name="import_compatibility">Compatibility</a>
 
 <table border="0" align="center" style="width:100%">
 
