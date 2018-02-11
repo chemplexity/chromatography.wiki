@@ -1,14 +1,13 @@
 
 # [Smooth](#smooth)
 
-The <code>smooth</code> method uses an <a href="#smoothing_references">asymmetric least squares</a> approach for signal smoothing.  
+The <code>smooth</code> function uses an <a href="#smoothing_references">asymmetric least squares</a> method for signal smoothing.  
 
 ## Contents
 1. <a href="#smoothing_syntax">Syntax</a>
 2. <a href="#smoothing_input">Input</a>
 3. <a href="#smoothing_options">Options</a>
-4. <a href="#smoothing_examples">Examples</a>
-5. <a href="#smoothing_references">References</a>
+4. <a href="#smoothing_references">References</a>
 
 ## <a name="smoothing_syntax">Syntax</a>
 
@@ -41,7 +40,7 @@ Structure containing chromatography data
 </tr>
 </table>
 
-## <a name="baseline_options">Options</a>
+## <a name="smoothing_options">Options</a>
 
 <table border="0" align="center" width="100%">
 
@@ -80,13 +79,13 @@ Structure containing chromatography data
 
 <td align="center" rowspan="1"><code><a name="smoothness">'smoothness'</a></code></td>
 <td align="center"><i>value</i></td>
-<td align="justify">Sets the <code>smoothness</code> parameter to <i>value</i></td>
+<td align="justify">Sets the <code>smoothness</code> parameter to <i>value</i> (range: <code>1E0</code> to <code>1E4</code>)</td>
 
 </tr><tr></tr><tr>
 
 <td align="center" rowspan="1"><code><a name="asymmetry">'asymmetry'</a></code></td>
 <td align="center"><i>value</i></td>
-<td align="justify">Sets the <code>asymmetry</code> parameter to <i>value</i></td>
+<td align="justify">Sets the <code>asymmetry</code> parameter to <i>value</i> (default: <code>0.5</code>)</td>
 
 </tr></table>
 
