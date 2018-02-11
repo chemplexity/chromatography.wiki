@@ -1,22 +1,22 @@
 
-#[Baseline](#baseline)
+# [Baseline](#baseline)
 
 The <code>baseline</code> method uses an <a href="#baseline_references">asymmetric least squares</a> approach for baseline correction. The <code>baseline</code> method takes chromatograms from your chromatography <code>data</code> and returns a global baseline for each signal.
 
-##Contents
+## Contents
 1. <a href="#baseline_syntax">Syntax</a>
 2. <a href="#baseline_input">Input</a>
 3. <a href="#baseline_options">Options</a>
 4. <a href="#baseline_examples">Examples</a>
 5. <a href="#baseline_references">References</a>
 
-##<a name="baseline_syntax">Syntax</a>
+## <a name="baseline_syntax">Syntax</a>
 
 ````matlab
 data = obj.baseline(data, 'OptionName', optionvalue,...)
 ````
 
-##<a name="baseline_input">Input</a>
+## <a name="baseline_input">Input</a>
 
 <table border="0" align="center" width="100%">
 <th>Name</th>
@@ -27,7 +27,7 @@ data = obj.baseline(data, 'OptionName', optionvalue,...)
 <tr>
 
 <td align="center" rowspan="1">
-<code><a name="data">'data'</a></code>
+<code><a name="data">data</a></code>
 </td>
 
 <td align="center">
@@ -41,7 +41,7 @@ Structure containing chromatography data
 </tr>
 </table>
 
-##<a name="baseline_options">Options</a>
+## <a name="baseline_options">Options</a>
 
 <table border="0" align="center" width="100%">
 
@@ -152,7 +152,7 @@ Set the <code>asymmetry</code> parameter to specified value
 </tr>
 </table>
 
-##<a name="baseline_examples">Examples</a>
+## <a name="baseline_examples">Examples</a>
 
 Manually set the parameters used for baseline calculation using the <a href="#smoothness"><code>smoothness</code></a> and <a href="#asymmetry"><code>asymmetry</code></a> options. Suggested ranges for these parameters are given below.
 
@@ -227,7 +227,7 @@ Manually set the parameters used for baseline calculation using the <a href="#sm
 </tr>
 </table>
 
-##<a name="baseline_references">References</a>
+## <a name="baseline_references">References</a>
 
 * <a href="http://pubs.acs.org/doi/abs/10.1021/ac034173t">P.H.C. Eilers, Analytical Chemistry, 75 (2003) 3631</a>
 
